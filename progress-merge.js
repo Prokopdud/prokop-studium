@@ -8,7 +8,9 @@
   var KEYS = [
     'anat_svaly_hk_study_v1', 'anat_axial_study_v1', 'anat_klouby_dk_v1',
     'latina_study_L1', 'latina_study_L2', 'latina_study_L3',
-    'latina_study_L4', 'latina_study_L5',     'latina_study_L6',
+    'latina_study_L4', 'latina_study_L5', 'latina_study_L6',
+    'latina_study_L7', 'latina_study_L8', 'latina_study_L9',
+    'latina_study_L10', 'latina_study_L11', 'latina_study_L12',
     'bio_p01_study_v1', 'bio_p01_lekce_v1',
     'sg_hk_proto_v1', 'sh_done', 'sh_fav', 'sh_last'
   ];
